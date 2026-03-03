@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    background-image: url(floresta-pokemon.jpg);
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+h1{
+    color:rgb(1, 7, 85);
+}
+
+.card {
+    background-color: #ffd400;
+    width: 300px;
+    height: 400px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    border: 3px solid rgb(1, 7, 85);
+    box-shadow: 0 0 15px rgba(0,0,0,0.2); 
+    
+  
+  
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+    margin-top: -15px;
+   
+   
+} 
+
+button {
+    padding: 8px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    width: 90%;
+  
+ 
+}
+img {
+    width: 150px;
+}
